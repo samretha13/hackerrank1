@@ -1,0 +1,28 @@
+# Python virtual environments & caches
+.venv/
+venv/
+backend/.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Node dependencies & frontend build output
+node_modules/
+frontend/node_modules/
+frontend/dist/
+.vite/
+
+# Environment secrets & keys
+.env
+backend/.env
+*.pem
+*.key
+
+# Archives & local nested directories
+code.zip
+chat_transcript.zip
+agent-trace.zip
+agent-trace/
+log.txt
+hackerrank/
+*.log

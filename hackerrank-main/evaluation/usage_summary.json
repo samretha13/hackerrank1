@@ -1,0 +1,15 @@
+{
+  "provider": "deterministic",
+  "model_name": "rule-scipy-engine",
+  "calls": 0,
+  "input_tokens": "unavailable",
+  "output_tokens": "unavailable",
+  "total_tokens": "unavailable",
+  "estimated_cost_usd": 0.0,
+  "requests_processed": 500,
+  "avg_tokens_per_request": "unavailable",
+  "avg_cost_per_request_usd": 0.0,
+  "run_source": "marketing_requests",
+  "started_at": "2026-12-13T09:00:53.401263+00:00",
+  "last_updated_at": "2026-12-13T09:00:53.401263+00:00"
+}
